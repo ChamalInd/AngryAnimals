@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c3034gd5fh188"]
 
+[ext_resource type="Script" uid="uid://ddi8hp64216vr" path="res://scenes/level_base/level_base.gd" id="1_cr6la"]
 [ext_resource type="Texture2D" uid="uid://dq3c3iredni66" path="res://assets/images/day/sky_bg.png" id="1_p2h7h"]
 [ext_resource type="Texture2D" uid="uid://cpoevtgjhnjoe" path="res://assets/images/day/clouds_bg.png" id="2_48c0a"]
 [ext_resource type="Texture2D" uid="uid://w7vavifosy7" path="res://assets/images/day/mountain_back_bg.png" id="3_cr6la"]
@@ -15,6 +16,8 @@
 normal = Vector2(-1, 0)
 
 [node name="LevelBase" type="Node" unique_id=53255109]
+script = ExtResource("1_cr6la")
+bird_scene = ExtResource("8_48c0a")
 
 [node name="BgImages" type="Node2D" parent="." unique_id=123019121]
 position = Vector2(0, -48.999996)
@@ -59,12 +62,19 @@ position = Vector2(21, 581)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=670183258]
 shape = SubResource("WorldBoundaryShape2D_25oof")
 
-[node name="AngryBird" parent="." unique_id=1148405762 instance=ExtResource("8_48c0a")]
-position = Vector2(115, 300)
-
 [node name="TempWall" type="StaticBody2D" parent="." unique_id=1294256653]
 position = Vector2(21, 581)
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="TempWall" unique_id=298177539]
 position = Vector2(1080, -298.5)
 shape = SubResource("WorldBoundaryShape2D_48c0a")
+
+[node name="SettleTimer" type="Timer" parent="." unique_id=1453347933]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="BirdSpawn" type="Marker2D" parent="." unique_id=1230227218]
+position = Vector2(110, 350)
+
+[connection signal="timeout" from="SettleTimer" to="." method="_on_settle_timer_timeout"]

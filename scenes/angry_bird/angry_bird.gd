@@ -80,6 +80,7 @@ func start_release() -> void:
 
 func die() -> void:
 	queue_free()
+	SignalHub.emit_bird_removed()
 
 
 func _on_body_entered(_body: Node) -> void:
