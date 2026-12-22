@@ -5,7 +5,8 @@
 [ext_resource type="AudioStream" uid="uid://bbumkt2x7a2mh" path="res://assets/audio/effects/stretch2.ogg" id="3_lpb8u"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_25oof"]
-bounce = 0.15
+bounce = 1.0
+absorbent = true
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_aarg2"]
 radius = 19.0
@@ -18,6 +19,7 @@ outline_color = Color(0, 0, 0, 1)
 [node name="AngryBird" type="RigidBody2D" unique_id=1148405762]
 input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_25oof")
+gravity_scale = 0.3
 freeze = true
 script = ExtResource("1_vgmrm")
 
@@ -39,3 +41,5 @@ label_settings = SubResource("LabelSettings_uxw3r")
 
 [node name="Stretching" type="AudioStreamPlayer2D" parent="." unique_id=1541782621]
 stream = ExtResource("3_lpb8u")
+
+[connection signal="sleeping_state_changed" from="." to="." method="_on_sleeping_state_changed"]
