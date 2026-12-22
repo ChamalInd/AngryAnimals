@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c0nnqca7pre2s" path="res://assets/images/Round/parrot.png" id="1_25oof"]
 [ext_resource type="Script" uid="uid://ccg5gqkex5a31" path="res://scenes/angry_bird/angry_bird.gd" id="1_vgmrm"]
+[ext_resource type="AudioStream" uid="uid://bbumkt2x7a2mh" path="res://assets/audio/effects/stretch2.ogg" id="3_lpb8u"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_25oof"]
 bounce = 0.15
@@ -15,6 +16,7 @@ outline_size = 8
 outline_color = Color(0, 0, 0, 1)
 
 [node name="AngryBird" type="RigidBody2D" unique_id=1148405762]
+input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_25oof")
 freeze = true
 script = ExtResource("1_vgmrm")
@@ -34,3 +36,6 @@ offset_right = 44.0
 offset_bottom = 27.0
 text = "Demo"
 label_settings = SubResource("LabelSettings_uxw3r")
+
+[node name="Stretching" type="AudioStreamPlayer2D" parent="." unique_id=1541782621]
+stream = ExtResource("3_lpb8u")
