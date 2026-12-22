@@ -8,12 +8,15 @@ extends RigidBody2D
 @onready var speech: AudioStreamPlayer2D = $Speech
 @onready var rest_timer: Timer = $RestTimer
 
+@export var puf_scene: PackedScene
+
 const DRAG_MIN: Vector2 = Vector2(-60, 0)
 const DRAG_MAX: Vector2 = Vector2(0, 60)
 const REST: float = 5.0
 const IMPULSE: float = 15.0
 
 var _is_dragging: bool = false
+var _is_dead: bool = false
 var _start: Vector2 = Vector2.ZERO
 var _drag_delta: Vector2 = Vector2.ZERO
 var _previous_drag_delta: Vector2 = Vector2.ZERO
@@ -79,8 +82,18 @@ func start_release() -> void:
 
 
 func die() -> void:
-	queue_free()
+	if (_is_dead):
+		return
+		
+	_is_dead = true
+	
 	SignalHub.emit_bird_removed()
+	
+	var new_puff: Puff = puf_scene.instantiate()
+	new_puff.position = global_position
+	get_tree().current_scene.add_child(new_puff)
+	
+	queue_free()
 
 
 func _on_body_entered(_body: Node) -> void:

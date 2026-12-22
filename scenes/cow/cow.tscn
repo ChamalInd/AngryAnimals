@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bwx1k0ljpvh4l"]
 
 [ext_resource type="PackedScene" uid="uid://bq1c7g3vu6pg6" path="res://scenes/breakable/breakable_shape.tscn" id="1_w6261"]
-[ext_resource type="Texture2D" uid="uid://bn26adunen1k7" path="res://assets/images/Round/frog.png" id="2_wo2y7"]
+[ext_resource type="Texture2D" uid="uid://vqbi2dh824wm" path="res://assets/images/Round/buffalo.png" id="2_wo2y7"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wo2y7"]
 radius = 28.0

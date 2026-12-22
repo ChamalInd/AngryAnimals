@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c0nnqca7pre2s" path="res://assets/images/Round/parrot.png" id="1_25oof"]
 [ext_resource type="Script" uid="uid://ccg5gqkex5a31" path="res://scenes/angry_bird/angry_bird.gd" id="1_vgmrm"]
+[ext_resource type="PackedScene" uid="uid://c2ihg0vhtyvgm" path="res://scenes/puff/puff.tscn" id="2_s6ft2"]
 [ext_resource type="AudioStream" uid="uid://bbumkt2x7a2mh" path="res://assets/audio/effects/stretch2.ogg" id="3_lpb8u"]
 [ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="3_p6j2p"]
 [ext_resource type="AudioStream" uid="uid://73rq0ax1tyfd" path="res://assets/audio/voices/720754__peter_scream__joy-6.mp3" id="4_a4j3w"]
@@ -42,6 +43,7 @@ freeze = true
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_vgmrm")
+puf_scene = ExtResource("2_s6ft2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1169569567]
 scale = Vector2(0.3, 0.3)
