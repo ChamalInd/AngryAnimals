@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dqswt4fopsfvn"]
+
+[ext_resource type="PackedScene" uid="uid://brjxxglllh0wq" path="res://scenes/blocker/blocker.tscn" id="1_duew7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cr6la"]
+size = Vector2(40, 40)
+
+[node name="BlockerIce" unique_id=2099680471 instance=ExtResource("1_duew7")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=579070742]
+scale = Vector2(0.5, 0.5)
+region_rect = Rect2(92, 39, 87, 90)
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=832092507]
+shape = SubResource("RectangleShape2D_cr6la")

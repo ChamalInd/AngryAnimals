@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://brjxxglllh0wq"]
+
+[ext_resource type="Texture2D" uid="uid://dv8w8pyo3viv8" path="res://assets/images/blocks.png" id="1_ytvyk"]
+
+[node name="Blocker" type="StaticBody2D" unique_id=2099680471]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=579070742]
+texture = ExtResource("1_ytvyk")
+region_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=832092507]
+position = Vector2(0, 0.5)
