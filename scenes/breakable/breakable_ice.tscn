@@ -21,6 +21,7 @@ stream_5/stream = ExtResource("7_bhmd3")
 size = Vector2(100, 16)
 
 [node name="BreakableIce" unique_id=2032956198 instance=ExtResource("1_532s4")]
+points = 50
 
 [node name="Sprite2D" parent="." index="0" unique_id=321201713]
 scale = Vector2(0.3, 0.2)

@@ -12,6 +12,7 @@ stream_1/stream = ExtResource("3_tn0f1")
 stream_2/stream = ExtResource("4_7hmy5")
 
 [node name="BreakablePolyRock" unique_id=2032956198 instance=ExtResource("1_bf7qa")]
+points = 500
 
 [node name="Sprite2D" parent="." index="0" unique_id=321201713]
 scale = Vector2(0.5, 0.5)

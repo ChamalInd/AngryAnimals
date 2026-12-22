@@ -2,12 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://dv8w8pyo3viv8" path="res://assets/images/blocks.png" id="1_krw3s"]
 [ext_resource type="Script" uid="uid://crcmg32mn2mjh" path="res://scenes/breakable/breakable.gd" id="1_psdui"]
+[ext_resource type="PackedScene" uid="uid://b4asv7hfdro26" path="res://scenes/score_label/score_label.tscn" id="2_ixgsq"]
 [ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="2_o1hyk"]
 
 [node name="Breakable" type="RigidBody2D" unique_id=2032956198]
 contact_monitor = true
 max_contacts_reported = 5
 script = ExtResource("1_psdui")
+score_label = ExtResource("2_ixgsq")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=321201713]
 texture = ExtResource("1_krw3s")

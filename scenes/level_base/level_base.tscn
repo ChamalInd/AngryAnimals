@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://d6vfmup073vp" path="res://scenes/breakable/breakable_ice.tscn" id="11_0oed1"]
 [ext_resource type="PackedScene" uid="uid://dnqydbm32hdkw" path="res://scenes/breakable/breakable_poly_rock.tscn" id="12_0oed1"]
 [ext_resource type="PackedScene" uid="uid://bwx1k0ljpvh4l" path="res://scenes/cow/cow.tscn" id="13_od1d2"]
+[ext_resource type="AudioStream" uid="uid://b6tnnp1e338o7" path="res://assets/audio/ambience/birdsong.wav" id="14_76fv4"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_25oof"]
 
@@ -167,5 +168,9 @@ position = Vector2(844, 421)
 
 [node name="Cow2" parent="Structure" unique_id=97622185 instance=ExtResource("13_od1d2")]
 position = Vector2(993, 421)
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=920381620]
+stream = ExtResource("14_76fv4")
+autoplay = true
 
 [connection signal="timeout" from="SettleTimer" to="." method="_on_settle_timer_timeout"]

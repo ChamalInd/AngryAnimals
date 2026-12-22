@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://bcmoxwildhbpo"]
+
+[ext_resource type="FontFile" uid="uid://cgp5adxkg5ey6" path="res://assets/font/Coiny-Regular.ttf" id="1_upi1q"]
+
+[resource]
+font = ExtResource("1_upi1q")
+font_size = 32
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
