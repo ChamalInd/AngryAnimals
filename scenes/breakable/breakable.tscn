@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bfb56x3ax6ciw"]
+
+[ext_resource type="Texture2D" uid="uid://dv8w8pyo3viv8" path="res://assets/images/blocks.png" id="1_krw3s"]
+[ext_resource type="Script" uid="uid://crcmg32mn2mjh" path="res://scenes/breakable/breakable.gd" id="1_psdui"]
+[ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="2_o1hyk"]
+
+[node name="Breakable" type="RigidBody2D" unique_id=2032956198]
+contact_monitor = true
+max_contacts_reported = 5
+script = ExtResource("1_psdui")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=321201713]
+texture = ExtResource("1_krw3s")
+region_enabled = true
+
+[node name="Label" type="Label" parent="." unique_id=1891481039]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.5
+offset_top = -17.0
+offset_right = 20.5
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+text = "999"
+label_settings = ExtResource("2_o1hyk")
+
+[node name="SettleTimer" type="Timer" parent="." unique_id=50642770]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="BreakSound" type="AudioStreamPlayer2D" parent="." unique_id=2095115133]
+
+[connection signal="finished" from="BreakSound" to="." method="_on_break_sound_finished"]

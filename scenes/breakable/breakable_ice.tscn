@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://d6vfmup073vp"]
+
+[ext_resource type="PackedScene" uid="uid://bq1c7g3vu6pg6" path="res://scenes/breakable/breakable_shape.tscn" id="1_532s4"]
+[ext_resource type="AudioStream" uid="uid://cb1cda1p0fro5" path="res://assets/audio/effects/breaking/bfh1_glass_breaking_01.ogg" id="2_kncr7"]
+[ext_resource type="AudioStream" uid="uid://bpbvh6pvg1sax" path="res://assets/audio/effects/breaking/bfh1_glass_breaking_02.ogg" id="3_72q1q"]
+[ext_resource type="AudioStream" uid="uid://brvi3p62t6561" path="res://assets/audio/effects/breaking/bfh1_glass_breaking_03.ogg" id="4_o5pba"]
+[ext_resource type="AudioStream" uid="uid://dsnlvls7jqxmq" path="res://assets/audio/effects/breaking/bfh1_glass_breaking_04.ogg" id="5_df3k3"]
+[ext_resource type="AudioStream" uid="uid://df28jh74exady" path="res://assets/audio/effects/breaking/bfh1_glass_breaking_05.ogg" id="6_8af1j"]
+[ext_resource type="AudioStream" uid="uid://cxxp4jpuf760h" path="res://assets/audio/effects/breaking/bfh1_glass_breaking_06.ogg" id="7_bhmd3"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_psdui"]
+streams_count = 6
+stream_0/stream = ExtResource("2_kncr7")
+stream_1/stream = ExtResource("3_72q1q")
+stream_2/stream = ExtResource("4_o5pba")
+stream_3/stream = ExtResource("5_df3k3")
+stream_4/stream = ExtResource("6_8af1j")
+stream_5/stream = ExtResource("7_bhmd3")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rdm6"]
+size = Vector2(100, 16)
+
+[node name="BreakableIce" unique_id=2032956198 instance=ExtResource("1_532s4")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=321201713]
+scale = Vector2(0.3, 0.2)
+region_rect = Rect2(196, 43, 340, 86)
+
+[node name="BreakSound" parent="." index="3" unique_id=2095115133]
+stream = SubResource("AudioStreamRandomizer_psdui")
+
+[node name="CollisionShape2D" parent="." index="4" unique_id=602758714]
+shape = SubResource("RectangleShape2D_6rdm6")

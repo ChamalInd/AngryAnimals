@@ -95,4 +95,5 @@ func _on_rest_timer_timeout() -> void:
 
 func _on_sleeping_state_changed() -> void:
 	if (sleeping):
+		SignalHub.emit_bird_sleeping()
 		die()

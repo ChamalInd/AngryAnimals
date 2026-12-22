@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bq1c7g3vu6pg6"]
+
+[ext_resource type="PackedScene" uid="uid://bfb56x3ax6ciw" path="res://scenes/breakable/breakable.tscn" id="1_4gbsy"]
+
+[node name="BreakableShape" unique_id=2032956198 instance=ExtResource("1_4gbsy")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." index="4" unique_id=602758714]

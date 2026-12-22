@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ba1gvh10wre2i"]
+
+[ext_resource type="PackedScene" uid="uid://bq1c7g3vu6pg6" path="res://scenes/breakable/breakable_shape.tscn" id="1_2s7a2"]
+[ext_resource type="AudioStream" uid="uid://cke5x15nkwu51" path="res://assets/audio/effects/breaking/bfh1_wood_breaking_01.ogg" id="2_orxpx"]
+[ext_resource type="AudioStream" uid="uid://dq3emrvk4sa5l" path="res://assets/audio/effects/breaking/bfh1_wood_breaking_02.ogg" id="3_5fsqm"]
+[ext_resource type="AudioStream" uid="uid://c4h3tpauyyovg" path="res://assets/audio/effects/breaking/bfh1_wood_breaking_03.ogg" id="4_c5rpv"]
+[ext_resource type="AudioStream" uid="uid://cphmrs5svlyl0" path="res://assets/audio/effects/breaking/bfh1_wood_breaking_04.ogg" id="5_udy4p"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_rjnxh"]
+streams_count = 4
+stream_0/stream = ExtResource("2_orxpx")
+stream_1/stream = ExtResource("3_5fsqm")
+stream_2/stream = ExtResource("4_c5rpv")
+stream_3/stream = ExtResource("5_udy4p")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2s7a2"]
+size = Vector2(100, 24)
+
+[node name="BreakableWood" unique_id=2032956198 instance=ExtResource("1_2s7a2")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=321201713]
+scale = Vector2(0.3, 0.3)
+region_rect = Rect2(200, 290, 336, 85)
+
+[node name="BreakSound" parent="." index="3" unique_id=2095115133]
+stream = SubResource("AudioStreamRandomizer_rjnxh")
+
+[node name="CollisionShape2D" parent="." index="4" unique_id=602758714]
+shape = SubResource("RectangleShape2D_2s7a2")
