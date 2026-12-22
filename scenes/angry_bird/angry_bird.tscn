@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://buafcms3xvkye"]
+
+[ext_resource type="Texture2D" uid="uid://c0nnqca7pre2s" path="res://assets/images/Round/parrot.png" id="1_25oof"]
+[ext_resource type="Script" uid="uid://ccg5gqkex5a31" path="res://scenes/angry_bird/angry_bird.gd" id="1_vgmrm"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_25oof"]
+bounce = 0.15
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aarg2"]
+radius = 19.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_uxw3r"]
+font_size = 24
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[node name="AngryBird" type="RigidBody2D" unique_id=1148405762]
+physics_material_override = SubResource("PhysicsMaterial_25oof")
+freeze = true
+script = ExtResource("1_vgmrm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1169569567]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_25oof")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1451619488]
+shape = SubResource("CircleShape2D_aarg2")
+
+[node name="Label" type="Label" parent="." unique_id=218429832]
+top_level = true
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 44.0
+offset_bottom = 27.0
+text = "Demo"
+label_settings = SubResource("LabelSettings_uxw3r")

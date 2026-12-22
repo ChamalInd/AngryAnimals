@@ -7,6 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://dpdbslaolgqkw" path="res://assets/images/day/bush_bg.png" id="5_uakon"]
 [ext_resource type="Texture2D" uid="uid://biqwniwqdop7y" path="res://assets/images/day/plants_hill_bg.png" id="6_0oed1"]
 [ext_resource type="Texture2D" uid="uid://dqv8ecbpwrc31" path="res://assets/images/day/ground_nohill_bg.png" id="7_od1d2"]
+[ext_resource type="PackedScene" uid="uid://buafcms3xvkye" path="res://scenes/angry_bird/angry_bird.tscn" id="8_48c0a"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_25oof"]
 
 [node name="LevelBase" type="Node" unique_id=53255109]
 
@@ -46,3 +49,12 @@ centered = false
 [node name="GroundNohillBg" type="Sprite2D" parent="BgImages" unique_id=899837334]
 texture = ExtResource("7_od1d2")
 centered = false
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=1667995113]
+position = Vector2(21, 581)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=670183258]
+shape = SubResource("WorldBoundaryShape2D_25oof")
+
+[node name="AngryBird" parent="." unique_id=1148405762 instance=ExtResource("8_48c0a")]
+position = Vector2(258, 255)
