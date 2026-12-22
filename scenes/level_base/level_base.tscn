@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c3034gd5fh188"]
+
+[ext_resource type="Texture2D" uid="uid://dq3c3iredni66" path="res://assets/images/day/sky_bg.png" id="1_p2h7h"]
+[ext_resource type="Texture2D" uid="uid://cpoevtgjhnjoe" path="res://assets/images/day/clouds_bg.png" id="2_48c0a"]
+[ext_resource type="Texture2D" uid="uid://w7vavifosy7" path="res://assets/images/day/mountain_back_bg.png" id="3_cr6la"]
+[ext_resource type="Texture2D" uid="uid://re77ila7ux32" path="res://assets/images/day/mountain_front_bg.png" id="4_v0a34"]
+[ext_resource type="Texture2D" uid="uid://dpdbslaolgqkw" path="res://assets/images/day/bush_bg.png" id="5_uakon"]
+[ext_resource type="Texture2D" uid="uid://biqwniwqdop7y" path="res://assets/images/day/plants_hill_bg.png" id="6_0oed1"]
+[ext_resource type="Texture2D" uid="uid://dqv8ecbpwrc31" path="res://assets/images/day/ground_nohill_bg.png" id="7_od1d2"]
+
+[node name="LevelBase" type="Node" unique_id=53255109]
+
+[node name="BgImages" type="Node2D" parent="." unique_id=123019121]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.7, 0.7)
+
+[node name="SkyBg" type="Sprite2D" parent="BgImages" unique_id=1592390956]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("1_p2h7h")
+centered = false
+
+[node name="CloudsBg" type="Sprite2D" parent="BgImages" unique_id=1213533545]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("2_48c0a")
+centered = false
+
+[node name="MountainBackBg" type="Sprite2D" parent="BgImages" unique_id=53281754]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_cr6la")
+centered = false
+
+[node name="MountainFrontBg" type="Sprite2D" parent="BgImages" unique_id=1312340263]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("4_v0a34")
+centered = false
+
+[node name="BushBg" type="Sprite2D" parent="BgImages" unique_id=876979552]
+texture = ExtResource("5_uakon")
+centered = false
+
+[node name="PlantsHillBg" type="Sprite2D" parent="BgImages" unique_id=908035734]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("6_0oed1")
+centered = false
+
+[node name="GroundNohillBg" type="Sprite2D" parent="BgImages" unique_id=899837334]
+texture = ExtResource("7_od1d2")
+centered = false
