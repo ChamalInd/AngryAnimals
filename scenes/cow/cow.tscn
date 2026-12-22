@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bwx1k0ljpvh4l"]
+
+[ext_resource type="PackedScene" uid="uid://bq1c7g3vu6pg6" path="res://scenes/breakable/breakable_shape.tscn" id="1_w6261"]
+[ext_resource type="Texture2D" uid="uid://bn26adunen1k7" path="res://assets/images/Round/frog.png" id="2_wo2y7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wo2y7"]
+radius = 28.0
+
+[node name="Cow" unique_id=2032956198 instance=ExtResource("1_w6261")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=321201713]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_wo2y7")
+region_enabled = false
+
+[node name="CollisionShape2D" parent="." index="4" unique_id=602758714]
+shape = SubResource("CircleShape2D_wo2y7")
