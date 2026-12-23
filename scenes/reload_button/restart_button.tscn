@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ck6aqemlenvyl"]
+
+[ext_resource type="Texture2D" uid="uid://dxcghbl3wk37l" path="res://assets/images/kenney_ui/Yellow/Default/button_round_gloss.png" id="1_vkov3"]
+[ext_resource type="Script" uid="uid://dm3rfwap1inik" path="res://scenes/reload_button/restart_button.gd" id="2_5fhld"]
+[ext_resource type="Texture2D" uid="uid://d0mve7iprv18d" path="res://assets/images/kenney_ui/Extra/Default/icon_repeat_dark.png" id="2_bdt3k"]
+
+[node name="RestartButton" type="TextureButton" unique_id=297630215]
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1_vkov3")
+script = ExtResource("2_5fhld")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=1355446203]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.5
+offset_top = -20.0
+offset_right = 20.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bdt3k")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

@@ -2,6 +2,26 @@
 
 [ext_resource type="Script" uid="uid://bydv2m5i5h7qk" path="res://scenes/game_ui/game_ui.gd" id="1_1i64n"]
 [ext_resource type="LabelSettings" uid="uid://bcmoxwildhbpo" path="res://references/score_label.tres" id="1_sq0em"]
+[ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/reload_button/restart_button.tscn" id="3_najyh"]
+[ext_resource type="FontFile" uid="uid://cgp5adxkg5ey6" path="res://assets/font/Coiny-Regular.ttf" id="4_2cwxn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ybu3c"]
+content_margin_left = 48.0
+content_margin_top = 32.0
+content_margin_right = 48.0
+content_margin_bottom = 32.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.9019608)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_wo2y7"]
+font = ExtResource("4_2cwxn")
+font_size = 64
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
 
 [node name="GameUI" type="Control" unique_id=1772007705]
 layout_mode = 3
@@ -29,4 +49,32 @@ text = "Score:
 00000"
 label_settings = ExtResource("1_sq0em")
 horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="BtnContainer" type="HBoxContainer" parent="MarginContainer" unique_id=31563434]
+layout_mode = 2
+
+[node name="RestartButton" parent="MarginContainer/BtnContainer" unique_id=297630215 instance=ExtResource("3_najyh")]
+layout_mode = 2
+
+[node name="LevelFailedPanelContainer" type="PanelContainer" parent="." unique_id=351136882]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -429.5
+offset_top = -56.0
+offset_right = 429.5
+offset_bottom = 56.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ybu3c")
+
+[node name="Label" type="Label" parent="LevelFailedPanelContainer" unique_id=640069209]
+layout_mode = 2
+text = "Better Luck Next Time!"
+label_settings = SubResource("LabelSettings_wo2y7")
+horizontal_alignment = 1
 vertical_alignment = 1

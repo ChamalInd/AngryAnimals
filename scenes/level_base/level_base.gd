@@ -14,6 +14,7 @@ extends Node
 @onready var queued_birds: Node2D = $QueuedBirds
 
 var _score: int = 0
+var _level_completed: bool = false
 
 
 func _ready() -> void:
@@ -29,8 +30,21 @@ func create_queue() -> void:
 		queued_birds.add_child(new_queue_bird)
 
 
+func level_completed() -> void:
+	SignalHub.emit_level_completed(_score, 0, 0)
+	_level_completed = true
+
+
 func spawn_bird() -> void:
+	if (_level_completed):
+		return
+		
+	if (get_tree().get_node_count_in_group("cows") == 0):
+		level_completed()
+		return
+	
 	if (queued_birds.get_child_count() == 0):
+		SignalHub.emit_level_failed()
 		return
 		
 	queued_birds.get_child(-1).queue_free()	
