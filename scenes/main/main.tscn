@@ -1,9 +1,38 @@
 [gd_scene format=3 uid="uid://cs25yy3dbkrts"]
 
 [ext_resource type="Texture2D" uid="uid://c4ri8okmigpum" path="res://assets/images/angry_birds_bg.png" id="1_iuonh"]
+[ext_resource type="Script" uid="uid://g0f8f6rkhc3n" path="res://scenes/main/main.gd" id="1_yyfjg"]
 [ext_resource type="FontFile" uid="uid://cgp5adxkg5ey6" path="res://assets/font/Coiny-Regular.ttf" id="2_k2fmo"]
+[ext_resource type="AudioStream" uid="uid://qw7wop732avb" path="res://assets/audio/voices/birds/bird1.wav" id="2_rofvo"]
 [ext_resource type="PackedScene" uid="uid://dfm8etms4c1la" path="res://scenes/level_select/level_select_button.tscn" id="3_k2fmo"]
+[ext_resource type="AudioStream" uid="uid://mmye2pwrhyv1" path="res://assets/audio/voices/birds/bird2.wav" id="3_tbnf8"]
 [ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/ui_button/ui_button.tscn" id="4_l3cfh"]
+[ext_resource type="AudioStream" uid="uid://oivhtn4sffhf" path="res://assets/audio/voices/birds/bird3.wav" id="4_r1bmu"]
+[ext_resource type="Texture2D" uid="uid://dai6efom1kpfs" path="res://assets/images/kenney_ui/Grey/Default/button_round_flat.png" id="5_6q06x"]
+[ext_resource type="AudioStream" uid="uid://bhrpd1j3r2kg7" path="res://assets/audio/voices/birds/bird4.wav" id="5_6w6mm"]
+[ext_resource type="AudioStream" uid="uid://dbt7i6eftkna0" path="res://assets/audio/voices/birds/bird5.wav" id="6_os81g"]
+[ext_resource type="Texture2D" uid="uid://bltq7nhv4gkt4" path="res://assets/images/game_icons/musicOn.png" id="6_ow5a4"]
+[ext_resource type="AudioStream" uid="uid://cghb213dae20w" path="res://assets/audio/voices/birds/bird6.wav" id="7_1k3ck"]
+[ext_resource type="AudioStream" uid="uid://bdmf7fb84gvjv" path="res://assets/audio/voices/goblins/goblin-1.wav" id="8_62f45"]
+[ext_resource type="AudioStream" uid="uid://ive7abm48rwx" path="res://assets/audio/music/Goblin_Tinker_Soldier_Spy.mp3" id="8_b1x3f"]
+[ext_resource type="AudioStream" uid="uid://p8rqbjue1e5r" path="res://assets/audio/voices/goblins/goblin-2.wav" id="9_6g32y"]
+[ext_resource type="AudioStream" uid="uid://bmeltv4raq4rl" path="res://assets/audio/voices/goblins/goblin-3.wav" id="10_5nwjq"]
+[ext_resource type="AudioStream" uid="uid://cew6hb1qjt3ts" path="res://assets/audio/voices/goblins/goblin-4.wav" id="11_g2upo"]
+[ext_resource type="AudioStream" uid="uid://drpdqem0xrjei" path="res://assets/audio/voices/goblins/goblin-5.wav" id="12_38d3o"]
+[ext_resource type="AudioStream" uid="uid://c4356tuch3plo" path="res://assets/audio/voices/goblins/goblin-6.wav" id="13_i6fjx"]
+[ext_resource type="AudioStream" uid="uid://ddan8omliwwyn" path="res://assets/audio/voices/goblins/goblin-7.wav" id="14_7dg2i"]
+[ext_resource type="AudioStream" uid="uid://cx27g0x31noiw" path="res://assets/audio/voices/goblins/goblin-8.wav" id="15_08tbl"]
+[ext_resource type="AudioStream" uid="uid://cqqgyi8enuuss" path="res://assets/audio/voices/goblins/goblin-9.wav" id="16_f4j1x"]
+[ext_resource type="AudioStream" uid="uid://bh52i02gqnjo1" path="res://assets/audio/voices/goblins/goblin-10.wav" id="17_wcrab"]
+[ext_resource type="AudioStream" uid="uid://byy1mc7il646l" path="res://assets/audio/voices/goblins/goblin-11.wav" id="18_gohbf"]
+[ext_resource type="AudioStream" uid="uid://cyh4jpi12aoi3" path="res://assets/audio/voices/goblins/goblin-12.wav" id="19_jucdw"]
+[ext_resource type="AudioStream" uid="uid://xi8vht3paej3" path="res://assets/audio/voices/goblins/goblin-13.wav" id="20_6miv3"]
+[ext_resource type="AudioStream" uid="uid://h7e55us5ysda" path="res://assets/audio/voices/goblins/goblin-14.wav" id="21_yisfj"]
+[ext_resource type="AudioStream" uid="uid://dekrp108lluj4" path="res://assets/audio/voices/goblins/goblin-15.wav" id="22_ftp6y"]
+[ext_resource type="AudioStream" uid="uid://cpxwm382fix4e" path="res://assets/audio/effects/catapult.ogg" id="23_pd34m"]
+[ext_resource type="AudioStream" uid="uid://cw3v1knvrfogc" path="res://assets/audio/effects/splash.ogg" id="24_qjyke"]
+[ext_resource type="AudioStream" uid="uid://bbumkt2x7a2mh" path="res://assets/audio/effects/stretch2.ogg" id="25_o8kno"]
+[ext_resource type="AudioStream" uid="uid://bwab0ylcuxmx4" path="res://assets/audio/effects/vanish.wav" id="26_7ahn0"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vom5j"]
 font = ExtResource("2_k2fmo")
@@ -19,6 +48,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_yyfjg")
+sound_array = Array[AudioStream]([ExtResource("2_rofvo"), ExtResource("3_tbnf8"), ExtResource("4_r1bmu"), ExtResource("5_6w6mm"), ExtResource("6_os81g"), ExtResource("7_1k3ck"), ExtResource("8_62f45"), ExtResource("9_6g32y"), ExtResource("10_5nwjq"), ExtResource("11_g2upo"), ExtResource("12_38d3o"), ExtResource("13_i6fjx"), ExtResource("14_7dg2i"), ExtResource("15_08tbl"), ExtResource("16_f4j1x"), ExtResource("17_wcrab"), ExtResource("18_gohbf"), ExtResource("19_jucdw"), ExtResource("20_6miv3"), ExtResource("21_yisfj"), ExtResource("22_ftp6y"), ExtResource("23_pd34m"), ExtResource("24_qjyke"), ExtResource("25_o8kno"), ExtResource("26_7ahn0")])
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=927290783]
 self_modulate = Color(1, 0.7607843, 0.39607844, 1)
@@ -81,8 +112,30 @@ theme_override_constants/margin_top = 12
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=413233979]
 layout_mode = 2
 
-[node name="RestartButton" parent="MarginContainer/HBoxContainer" unique_id=297630215 instance=ExtResource("4_l3cfh")]
+[node name="ExitButton" parent="MarginContainer/HBoxContainer" unique_id=297630215 instance=ExtResource("4_l3cfh")]
 layout_mode = 2
+icon_offset = Vector2(0, 0)
+icon_size = Vector2(35, 35)
+icon_texture = ExtResource("5_6q06x")
+button_action = 2
 
-[node name="RestartButton2" parent="MarginContainer/HBoxContainer" unique_id=1301087532 instance=ExtResource("4_l3cfh")]
+[node name="MuteButton" parent="MarginContainer/HBoxContainer" unique_id=1301087532 instance=ExtResource("4_l3cfh")]
 layout_mode = 2
+icon_offset = Vector2(0, 0)
+icon_size = Vector2(50, 50)
+icon_texture = ExtResource("6_ow5a4")
+button_action = 2
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1777146636]
+stream = ExtResource("8_b1x3f")
+autoplay = true
+
+[node name="Effects" type="AudioStreamPlayer2D" parent="." unique_id=842270482]
+
+[node name="EffectTimer" type="Timer" parent="." unique_id=1951294960]
+wait_time = 1.5
+autostart = true
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/MuteButton" to="." method="_on_mute_button_pressed"]
+[connection signal="timeout" from="EffectTimer" to="." method="_on_effect_timer_timeout"]

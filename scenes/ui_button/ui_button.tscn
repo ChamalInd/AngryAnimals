@@ -9,6 +9,8 @@ offset_right = 40.0
 offset_bottom = 40.0
 texture_normal = ExtResource("1_xt8u4")
 script = ExtResource("2_dxprj")
+icon_offset = Vector2(0, 2)
+icon_texture = ExtResource("3_o54dh")
 
 [node name="Icon" type="TextureRect" parent="." unique_id=1355446203]
 layout_mode = 1

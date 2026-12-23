@@ -4,8 +4,8 @@
 [ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="1_by0qf"]
 [ext_resource type="Texture2D" uid="uid://qs881ehu2lqs" path="res://assets/images/kenney_ui/Green/Default/star_outline.png" id="1_xcdys"]
 [ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/ui_button/ui_button.tscn" id="2_xcdys"]
-[ext_resource type="Texture2D" uid="uid://d0mve7iprv18d" path="res://assets/images/kenney_ui/Extra/Default/icon_repeat_dark.png" id="5_pi076"]
 [ext_resource type="Texture2D" uid="uid://cbmhtfbb8ksx0" path="res://assets/images/kenney_ui/Grey/Default/arrow_basic_e.png" id="6_dga55"]
+[ext_resource type="PackedScene" uid="uid://bic4f3tfhjnha" path="res://scenes/ui_button/reload_button.tscn" id="6_fewrk"]
 [ext_resource type="AudioStream" uid="uid://63rth832o5sn" path="res://assets/audio/ui/chime2.wav" id="6_xeqvr"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sbyiq"]
@@ -126,10 +126,8 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="RestartButton" parent="VBoxContainer/HBoxContainer" unique_id=297630215 instance=ExtResource("2_xcdys")]
+[node name="ReloadButton" parent="VBoxContainer/HBoxContainer" unique_id=297630215 instance=ExtResource("6_fewrk")]
 layout_mode = 2
-icon_offset = Vector2(0, 2)
-icon_texture = ExtResource("5_pi076")
 
 [node name="NextLevelButton" parent="VBoxContainer/HBoxContainer" unique_id=623604594 instance=ExtResource("2_xcdys")]
 layout_mode = 2

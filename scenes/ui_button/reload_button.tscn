@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bic4f3tfhjnha"]
+
+[ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/ui_button/ui_button.tscn" id="1_adbol"]
+
+[node name="ReloadButton" unique_id=297630215 instance=ExtResource("1_adbol")]

@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/ui_button/ui_button.tscn" id="3_najyh"]
 [ext_resource type="FontFile" uid="uid://cgp5adxkg5ey6" path="res://assets/font/Coiny-Regular.ttf" id="4_2cwxn"]
 [ext_resource type="Texture2D" uid="uid://cwrwhhxqcsgjw" path="res://assets/images/kenney_ui/Grey/Default/arrow_basic_w.png" id="4_8qcbp"]
-[ext_resource type="Texture2D" uid="uid://d0mve7iprv18d" path="res://assets/images/kenney_ui/Extra/Default/icon_repeat_dark.png" id="4_hk0ve"]
+[ext_resource type="PackedScene" uid="uid://bic4f3tfhjnha" path="res://scenes/ui_button/reload_button.tscn" id="5_8qcbp"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ybu3c"]
 content_margin_left = 48.0
@@ -64,10 +64,8 @@ icon_texture = ExtResource("4_8qcbp")
 button_action = 1
 navigate_path = "res://scenes/main/main.tscn"
 
-[node name="RestartButton" parent="MarginContainer/BtnContainer" unique_id=1995630208 instance=ExtResource("3_najyh")]
+[node name="ReloadButton" parent="MarginContainer/BtnContainer" unique_id=1018979313 instance=ExtResource("5_8qcbp")]
 layout_mode = 2
-icon_offset = Vector2(0, 2)
-icon_texture = ExtResource("4_hk0ve")
 
 [node name="LevelFailedPanelContainer" type="PanelContainer" parent="." unique_id=351136882]
 layout_mode = 1

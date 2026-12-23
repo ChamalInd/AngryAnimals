@@ -42,8 +42,12 @@ func calculate_stars() -> int:
 	return 1
 
 func level_completed() -> void:
+	var stars: int = calculate_stars()
 	_score += unused_score * queued_birds.get_child_count()
-	SignalHub.emit_level_completed(_score, calculate_stars(), level_number)
+	SignalHub.emit_level_completed(_score, stars, level_number)
+	
+	ScoreManager.record_results(level_number, _score, stars)
+	
 	_level_completed = true
 
 
