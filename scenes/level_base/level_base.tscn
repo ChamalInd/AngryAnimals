@@ -25,41 +25,65 @@ normal = Vector2(-1, 0)
 script = ExtResource("1_cr6la")
 bird_scene = ExtResource("8_48c0a")
 
-[node name="BgImages" type="Node2D" parent="." unique_id=123019121]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.7, 0.7)
+[node name="BgImages" type="Node2D" parent="." unique_id=1904866844]
 
 [node name="SkyBg" type="Sprite2D" parent="BgImages" unique_id=1592390956]
-scale = Vector2(0.99999994, 0.99999994)
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
 texture = ExtResource("1_p2h7h")
 centered = false
 
-[node name="CloudsBg" type="Sprite2D" parent="BgImages" unique_id=1213533545]
-scale = Vector2(0.99999994, 0.99999994)
+[node name="Parallax2D" type="Parallax2D" parent="BgImages" unique_id=165192325]
+scroll_scale = Vector2(0.5, 1)
+
+[node name="CloudsBg" type="Sprite2D" parent="BgImages/Parallax2D" unique_id=1213533545]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
 texture = ExtResource("2_48c0a")
 centered = false
 
-[node name="MountainBackBg" type="Sprite2D" parent="BgImages" unique_id=53281754]
-scale = Vector2(0.99999994, 0.99999994)
+[node name="Parallax2D2" type="Parallax2D" parent="BgImages" unique_id=1492877303]
+scroll_scale = Vector2(0.2, 1)
+
+[node name="MountainBackBg" type="Sprite2D" parent="BgImages/Parallax2D2" unique_id=53281754]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
 texture = ExtResource("3_cr6la")
 centered = false
 
-[node name="MountainFrontBg" type="Sprite2D" parent="BgImages" unique_id=1312340263]
-scale = Vector2(0.99999994, 0.99999994)
+[node name="Parallax2D3" type="Parallax2D" parent="BgImages" unique_id=912436176]
+scroll_scale = Vector2(0.3, 1)
+
+[node name="MountainFrontBg" type="Sprite2D" parent="BgImages/Parallax2D3" unique_id=1312340263]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
 texture = ExtResource("4_v0a34")
 centered = false
 
-[node name="BushBg" type="Sprite2D" parent="BgImages" unique_id=876979552]
+[node name="Parallax2D4" type="Parallax2D" parent="BgImages" unique_id=164927202]
+scroll_scale = Vector2(0.45, 1)
+
+[node name="BushBg" type="Sprite2D" parent="BgImages/Parallax2D4" unique_id=876979552]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.7, 0.7)
 texture = ExtResource("5_uakon")
 centered = false
 
-[node name="PlantsHillBg" type="Sprite2D" parent="BgImages" unique_id=908035734]
-scale = Vector2(0.99999994, 0.99999994)
+[node name="Parallax2D5" type="Parallax2D" parent="BgImages" unique_id=818981895]
+scroll_scale = Vector2(0.7, 1)
+
+[node name="PlantsHillBg" type="Sprite2D" parent="BgImages/Parallax2D5" unique_id=908035734]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
 texture = ExtResource("6_0oed1")
 centered = false
 
-[node name="GroundNohillBg" type="Sprite2D" parent="BgImages" unique_id=899837334]
+[node name="Parallax2D6" type="Parallax2D" parent="BgImages" unique_id=1386878417]
+
+[node name="GroundNohillBg" type="Sprite2D" parent="BgImages/Parallax2D6" unique_id=899837334]
 z_index = 10
+position = Vector2(0, -48.999996)
+scale = Vector2(0.7, 0.7)
 texture = ExtResource("7_od1d2")
 centered = false
 
