@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://bwvkh2mfllfwn"]
+
+[ext_resource type="PackedScene" uid="uid://c3034gd5fh188" path="res://scenes/level_base/level_base.tscn" id="1_mlvj2"]
+[ext_resource type="Texture2D" uid="uid://dq3c3iredni66" path="res://assets/images/day/sky_bg.png" id="2_w2kin"]
+[ext_resource type="Texture2D" uid="uid://cpoevtgjhnjoe" path="res://assets/images/day/clouds_bg.png" id="3_vmvtq"]
+[ext_resource type="Texture2D" uid="uid://w7vavifosy7" path="res://assets/images/day/mountain_back_bg.png" id="4_wpo6p"]
+[ext_resource type="Texture2D" uid="uid://re77ila7ux32" path="res://assets/images/day/mountain_front_bg.png" id="5_keo2f"]
+[ext_resource type="Texture2D" uid="uid://dpdbslaolgqkw" path="res://assets/images/day/bush_bg.png" id="6_poyxm"]
+[ext_resource type="Texture2D" uid="uid://biqwniwqdop7y" path="res://assets/images/day/plants_hill_bg.png" id="7_1r635"]
+[ext_resource type="Texture2D" uid="uid://dqv8ecbpwrc31" path="res://assets/images/day/ground_nohill_bg.png" id="8_0llrd"]
+[ext_resource type="PackedScene" uid="uid://dqswt4fopsfvn" path="res://scenes/blocker/blocker_ice.tscn" id="9_vnih0"]
+[ext_resource type="PackedScene" uid="uid://dnrso1odi1ol8" path="res://scenes/blocker/blocker_rock.tscn" id="10_lors5"]
+[ext_resource type="PackedScene" uid="uid://cfwmo07rldm5y" path="res://scenes/blocker/blocker_wood.tscn" id="11_tlv5m"]
+[ext_resource type="PackedScene" uid="uid://ba1gvh10wre2i" path="res://scenes/breakable/breakable_wood.tscn" id="12_7346d"]
+[ext_resource type="PackedScene" uid="uid://d6vfmup073vp" path="res://scenes/breakable/breakable_ice.tscn" id="13_nnwyb"]
+[ext_resource type="PackedScene" uid="uid://dnqydbm32hdkw" path="res://scenes/breakable/breakable_poly_rock.tscn" id="14_hju02"]
+[ext_resource type="PackedScene" uid="uid://bwx1k0ljpvh4l" path="res://scenes/cow/cow.tscn" id="15_obtgi"]
+
+[node name="LevelOne" unique_id=53255109 instance=ExtResource("1_mlvj2")]
+level_number = 1
+
+[node name="SkyBg" type="Sprite2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="0" unique_id=54839135]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
+texture = ExtResource("2_w2kin")
+centered = false
+
+[node name="Parallax2D" type="Parallax2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="1" unique_id=1855999775]
+scroll_scale = Vector2(0.5, 1)
+
+[node name="CloudsBg" type="Sprite2D" parent="BgImages/Parallax2D" index="0" unique_id=428831089]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
+texture = ExtResource("3_vmvtq")
+centered = false
+
+[node name="Parallax2D2" type="Parallax2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="2" unique_id=1890637468]
+scroll_scale = Vector2(0.2, 1)
+
+[node name="MountainBackBg" type="Sprite2D" parent="BgImages/Parallax2D2" index="0" unique_id=1174455360]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
+texture = ExtResource("4_wpo6p")
+centered = false
+
+[node name="Parallax2D3" type="Parallax2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="3" unique_id=1875268533]
+scroll_scale = Vector2(0.3, 1)
+
+[node name="MountainFrontBg" type="Sprite2D" parent="BgImages/Parallax2D3" index="0" unique_id=1521375672]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
+texture = ExtResource("5_keo2f")
+centered = false
+
+[node name="Parallax2D4" type="Parallax2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="4" unique_id=1367292168]
+scroll_scale = Vector2(0.45, 1)
+
+[node name="BushBg" type="Sprite2D" parent="BgImages/Parallax2D4" index="0" unique_id=274304434]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("6_poyxm")
+centered = false
+
+[node name="Parallax2D5" type="Parallax2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="5" unique_id=957445667]
+scroll_scale = Vector2(0.7, 1)
+
+[node name="PlantsHillBg" type="Sprite2D" parent="BgImages/Parallax2D5" index="0" unique_id=1151903956]
+position = Vector2(0, -48.999996)
+scale = Vector2(0.6999999, 0.6999999)
+texture = ExtResource("7_1r635")
+centered = false
+
+[node name="Parallax2D6" type="Parallax2D" parent="BgImages" parent_id_path=PackedInt32Array(1904866844) index="6" unique_id=121943981]
+
+[node name="GroundNohillBg" type="Sprite2D" parent="BgImages/Parallax2D6" index="0" unique_id=728601497]
+z_index = 10
+position = Vector2(0, -48.999996)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("8_0llrd")
+centered = false
+
+[node name="BlockerIce" parent="Blockers" parent_id_path=PackedInt32Array(942425261) index="0" unique_id=2099680471 instance=ExtResource("9_vnih0")]
+position = Vector2(544, 551)
+
+[node name="BlockerRock" parent="Blockers" parent_id_path=PackedInt32Array(942425261) index="1" unique_id=1192106526 instance=ExtResource("10_lors5")]
+position = Vector2(637, 549)
+
+[node name="BlockerWood" parent="Blockers" parent_id_path=PackedInt32Array(942425261) index="2" unique_id=1607883757 instance=ExtResource("11_tlv5m")]
+position = Vector2(730, 549)
+
+[node name="BreakableWood13" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="0" unique_id=2032956198 instance=ExtResource("12_7346d")]
+position = Vector2(802, 523)
+rotation = 1.5707964
+
+[node name="BreakableWood14" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="1" unique_id=1130579498 instance=ExtResource("12_7346d")]
+position = Vector2(888, 523)
+rotation = 1.5707964
+
+[node name="BreakableWood15" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="2" unique_id=586003829 instance=ExtResource("12_7346d")]
+position = Vector2(845, 461)
+
+[node name="BreakableWood16" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="3" unique_id=193270484 instance=ExtResource("12_7346d")]
+position = Vector2(802, 399)
+rotation = 1.5707964
+
+[node name="BreakableWood17" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="4" unique_id=1510646386 instance=ExtResource("12_7346d")]
+position = Vector2(888, 399)
+rotation = 1.5707964
+
+[node name="BreakableWood18" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="5" unique_id=1623642732 instance=ExtResource("12_7346d")]
+position = Vector2(845, 337)
+
+[node name="BreakableIce7" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="6" unique_id=172193407 instance=ExtResource("13_nnwyb")]
+position = Vector2(810, 275)
+rotation = 1.5707964
+
+[node name="BreakableIce8" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="7" unique_id=483820346 instance=ExtResource("13_nnwyb")]
+position = Vector2(846, 275)
+rotation = 1.5707964
+
+[node name="BreakableIce9" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="8" unique_id=1656412723 instance=ExtResource("13_nnwyb")]
+position = Vector2(880, 275)
+rotation = 1.5707964
+
+[node name="BreakablePolyRock3" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="9" unique_id=2066764644 instance=ExtResource("14_hju02")]
+position = Vector2(845, 203)
+
+[node name="Cow3" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="10" unique_id=253712182 instance=ExtResource("15_obtgi")]
+position = Vector2(844, 421)
+
+[node name="BirdeCam" parent="." index="9" unique_id=222429181]
+position = Vector2(1028, 324)

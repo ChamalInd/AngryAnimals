@@ -9,6 +9,10 @@ extends Node
 @export var queue_space: float = 50.0
 
 @export_group("Scoring")
+@export var two_star_score: int = 11000
+@export var three_star_score: int = 12500
+@export var unused_score: int = 1000
+@export var level_number: int = 0
 
 @onready var bird_spawn: Marker2D = $BirdSpawn
 @onready var settle_timer: Timer = $SettleTimer
@@ -32,17 +36,19 @@ func create_queue() -> void:
 		queued_birds.add_child(new_queue_bird)
 
 
+func calculate_stars() -> int:
+	if (_score >= three_star_score): return 3
+	if (_score >= two_star_score): return 2
+	return 1
+
 func level_completed() -> void:
-	SignalHub.emit_level_completed(_score, 0, 0)
-	print("ok")
+	_score += unused_score * queued_birds.get_child_count()
+	SignalHub.emit_level_completed(_score, calculate_stars(), level_number)
 	_level_completed = true
 
 
 func spawn_bird() -> void:
-	if (_level_completed):
-		return
-		
-	print(get_tree().get_node_count_in_group("cows"))
+	if (_level_completed): return
 		
 	if (get_tree().get_node_count_in_group("cows") == 0):
 		level_completed()
@@ -54,8 +60,7 @@ func spawn_bird() -> void:
 		
 	queued_birds.get_child(-1).queue_free()	
 	
-	if (!bird_scene): 
-		return
+	if (!bird_scene): return
 		
 	var new_bird: AngryBird = bird_scene.instantiate()
 	new_bird.position = bird_spawn.global_position

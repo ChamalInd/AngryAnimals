@@ -1,19 +1,8 @@
 [gd_scene format=3 uid="uid://c3034gd5fh188"]
 
 [ext_resource type="Script" uid="uid://ddi8hp64216vr" path="res://scenes/level_base/level_base.gd" id="1_cr6la"]
-[ext_resource type="Texture2D" uid="uid://dq3c3iredni66" path="res://assets/images/day/sky_bg.png" id="1_p2h7h"]
-[ext_resource type="Texture2D" uid="uid://cpoevtgjhnjoe" path="res://assets/images/day/clouds_bg.png" id="2_48c0a"]
-[ext_resource type="Texture2D" uid="uid://w7vavifosy7" path="res://assets/images/day/mountain_back_bg.png" id="3_cr6la"]
-[ext_resource type="Texture2D" uid="uid://re77ila7ux32" path="res://assets/images/day/mountain_front_bg.png" id="4_v0a34"]
-[ext_resource type="Texture2D" uid="uid://dpdbslaolgqkw" path="res://assets/images/day/bush_bg.png" id="5_uakon"]
-[ext_resource type="Texture2D" uid="uid://biqwniwqdop7y" path="res://assets/images/day/plants_hill_bg.png" id="6_0oed1"]
-[ext_resource type="Texture2D" uid="uid://dqv8ecbpwrc31" path="res://assets/images/day/ground_nohill_bg.png" id="7_od1d2"]
 [ext_resource type="PackedScene" uid="uid://buafcms3xvkye" path="res://scenes/angry_bird/angry_bird.tscn" id="8_48c0a"]
-[ext_resource type="PackedScene" uid="uid://ba1gvh10wre2i" path="res://scenes/breakable/breakable_wood.tscn" id="10_uakon"]
-[ext_resource type="PackedScene" uid="uid://d6vfmup073vp" path="res://scenes/breakable/breakable_ice.tscn" id="11_0oed1"]
-[ext_resource type="PackedScene" uid="uid://dnqydbm32hdkw" path="res://scenes/breakable/breakable_poly_rock.tscn" id="12_0oed1"]
 [ext_resource type="PackedScene" uid="uid://b12qmf611xg14" path="res://scenes/level_completed/level_completed_ui.tscn" id="12_bkv5l"]
-[ext_resource type="PackedScene" uid="uid://bwx1k0ljpvh4l" path="res://scenes/cow/cow.tscn" id="13_od1d2"]
 [ext_resource type="AudioStream" uid="uid://b6tnnp1e338o7" path="res://assets/audio/ambience/birdsong.wav" id="14_76fv4"]
 [ext_resource type="PackedScene" uid="uid://cmyqjk2ircsot" path="res://scenes/camera/birde_cam.tscn" id="15_hltye"]
 [ext_resource type="PackedScene" uid="uid://bp7nhhhxabbl1" path="res://scenes/bird_queue/bird_queue.tscn" id="16_gnfto"]
@@ -28,68 +17,10 @@ normal = Vector2(-1, 0)
 script = ExtResource("1_cr6la")
 bird_scene = ExtResource("8_48c0a")
 queued_bird_scene = ExtResource("16_gnfto")
+two_star_score = 1100
+three_star_score = 1250
 
 [node name="BgImages" type="Node2D" parent="." unique_id=1904866844]
-
-[node name="SkyBg" type="Sprite2D" parent="BgImages" unique_id=1592390956]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.6999999, 0.6999999)
-texture = ExtResource("1_p2h7h")
-centered = false
-
-[node name="Parallax2D" type="Parallax2D" parent="BgImages" unique_id=165192325]
-scroll_scale = Vector2(0.5, 1)
-
-[node name="CloudsBg" type="Sprite2D" parent="BgImages/Parallax2D" unique_id=1213533545]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.6999999, 0.6999999)
-texture = ExtResource("2_48c0a")
-centered = false
-
-[node name="Parallax2D2" type="Parallax2D" parent="BgImages" unique_id=1492877303]
-scroll_scale = Vector2(0.2, 1)
-
-[node name="MountainBackBg" type="Sprite2D" parent="BgImages/Parallax2D2" unique_id=53281754]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.6999999, 0.6999999)
-texture = ExtResource("3_cr6la")
-centered = false
-
-[node name="Parallax2D3" type="Parallax2D" parent="BgImages" unique_id=912436176]
-scroll_scale = Vector2(0.3, 1)
-
-[node name="MountainFrontBg" type="Sprite2D" parent="BgImages/Parallax2D3" unique_id=1312340263]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.6999999, 0.6999999)
-texture = ExtResource("4_v0a34")
-centered = false
-
-[node name="Parallax2D4" type="Parallax2D" parent="BgImages" unique_id=164927202]
-scroll_scale = Vector2(0.45, 1)
-
-[node name="BushBg" type="Sprite2D" parent="BgImages/Parallax2D4" unique_id=876979552]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("5_uakon")
-centered = false
-
-[node name="Parallax2D5" type="Parallax2D" parent="BgImages" unique_id=818981895]
-scroll_scale = Vector2(0.7, 1)
-
-[node name="PlantsHillBg" type="Sprite2D" parent="BgImages/Parallax2D5" unique_id=908035734]
-position = Vector2(0, -48.999996)
-scale = Vector2(0.6999999, 0.6999999)
-texture = ExtResource("6_0oed1")
-centered = false
-
-[node name="Parallax2D6" type="Parallax2D" parent="BgImages" unique_id=1386878417]
-
-[node name="GroundNohillBg" type="Sprite2D" parent="BgImages/Parallax2D6" unique_id=899837334]
-z_index = 10
-position = Vector2(0, -48.999996)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("7_od1d2")
-centered = false
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=767690251]
 
@@ -115,12 +46,12 @@ position = Vector2(811, 573)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=670183258]
 shape = SubResource("WorldBoundaryShape2D_25oof")
 
-[node name="TempWall" type="Area2D" parent="." unique_id=426319189]
+[node name="LevelBarrier" type="Area2D" parent="." unique_id=426319189]
 position = Vector2(2007, 476)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="TempWall" unique_id=1244450154]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelBarrier" unique_id=1244450154]
 shape = SubResource("WorldBoundaryShape2D_hltye")
 
 [node name="SettleTimer" type="Timer" parent="." unique_id=1453347933]
@@ -136,86 +67,6 @@ position = Vector2(110, 350)
 [node name="Structure" type="Node2D" parent="." unique_id=1854732772]
 y_sort_enabled = true
 
-[node name="BreakableWood" parent="Structure" unique_id=2032956198 instance=ExtResource("10_uakon")]
-position = Vector2(802, 523)
-rotation = 1.5707964
-
-[node name="BreakableWood2" parent="Structure" unique_id=301775288 instance=ExtResource("10_uakon")]
-position = Vector2(888, 523)
-rotation = 1.5707964
-
-[node name="BreakableWood3" parent="Structure" unique_id=1805184263 instance=ExtResource("10_uakon")]
-position = Vector2(845, 461)
-
-[node name="BreakableWood4" parent="Structure" unique_id=2058472224 instance=ExtResource("10_uakon")]
-position = Vector2(802, 399)
-rotation = 1.5707964
-
-[node name="BreakableWood5" parent="Structure" unique_id=784910119 instance=ExtResource("10_uakon")]
-position = Vector2(888, 399)
-rotation = 1.5707964
-
-[node name="BreakableWood6" parent="Structure" unique_id=2134246208 instance=ExtResource("10_uakon")]
-position = Vector2(845, 337)
-
-[node name="BreakableIce" parent="Structure" unique_id=1524654592 instance=ExtResource("11_0oed1")]
-position = Vector2(810, 275)
-rotation = 1.5707964
-
-[node name="BreakableIce2" parent="Structure" unique_id=1482174084 instance=ExtResource("11_0oed1")]
-position = Vector2(846, 275)
-rotation = 1.5707964
-
-[node name="BreakableIce3" parent="Structure" unique_id=871773493 instance=ExtResource("11_0oed1")]
-position = Vector2(880, 275)
-rotation = 1.5707964
-
-[node name="BreakableWood7" parent="Structure" unique_id=810208234 instance=ExtResource("10_uakon")]
-position = Vector2(950, 523)
-rotation = 1.5707964
-
-[node name="BreakableWood8" parent="Structure" unique_id=452927100 instance=ExtResource("10_uakon")]
-position = Vector2(1036, 523)
-rotation = 1.5707964
-
-[node name="BreakableWood9" parent="Structure" unique_id=1383143769 instance=ExtResource("10_uakon")]
-position = Vector2(993, 461)
-
-[node name="BreakableWood10" parent="Structure" unique_id=548475619 instance=ExtResource("10_uakon")]
-position = Vector2(950, 399)
-rotation = 1.5707964
-
-[node name="BreakableWood11" parent="Structure" unique_id=1430878817 instance=ExtResource("10_uakon")]
-position = Vector2(1036, 399)
-rotation = 1.5707964
-
-[node name="BreakableWood12" parent="Structure" unique_id=1723372065 instance=ExtResource("10_uakon")]
-position = Vector2(993, 337)
-
-[node name="BreakableIce4" parent="Structure" unique_id=1151645581 instance=ExtResource("11_0oed1")]
-position = Vector2(958, 275)
-rotation = 1.5707964
-
-[node name="BreakableIce5" parent="Structure" unique_id=1748112044 instance=ExtResource("11_0oed1")]
-position = Vector2(994, 275)
-rotation = 1.5707964
-
-[node name="BreakableIce6" parent="Structure" unique_id=758146788 instance=ExtResource("11_0oed1")]
-position = Vector2(1028, 275)
-rotation = 1.5707964
-
-[node name="BreakablePolyRock" parent="Structure" unique_id=2047783914 instance=ExtResource("12_0oed1")]
-position = Vector2(845, 203)
-
-[node name="BreakablePolyRock2" parent="Structure" unique_id=647703378 instance=ExtResource("12_0oed1")]
-position = Vector2(993, 203)
-
-[node name="Cow" parent="Structure" unique_id=14008913 instance=ExtResource("13_od1d2")]
-position = Vector2(844, 421)
-
-[node name="Cow2" parent="Structure" unique_id=97622185 instance=ExtResource("13_od1d2")]
-position = Vector2(993, 421)
-
 [node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=920381620]
 stream = ExtResource("14_76fv4")
 autoplay = true
@@ -230,5 +81,5 @@ limit_bottom = 648
 [node name="QueuedBirds" type="Node2D" parent="." unique_id=745030565]
 position = Vector2(136, 549)
 
-[connection signal="body_entered" from="TempWall" to="." method="_on_temp_wall_body_entered"]
+[connection signal="body_entered" from="LevelBarrier" to="." method="_on_temp_wall_body_entered"]
 [connection signal="timeout" from="SettleTimer" to="." method="_on_settle_timer_timeout"]

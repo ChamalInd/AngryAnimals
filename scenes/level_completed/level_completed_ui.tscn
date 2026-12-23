@@ -4,6 +4,7 @@
 [ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="1_by0qf"]
 [ext_resource type="Texture2D" uid="uid://qs881ehu2lqs" path="res://assets/images/kenney_ui/Green/Default/star_outline.png" id="1_xcdys"]
 [ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/reload_button/restart_button.tscn" id="2_xcdys"]
+[ext_resource type="AudioStream" uid="uid://63rth832o5sn" path="res://assets/audio/ui/chime2.wav" id="6_xeqvr"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sbyiq"]
 content_margin_left = 12.0
@@ -91,7 +92,7 @@ layout_mode = 2
 size_flags_vertical = 8
 theme_override_constants/separation = 12
 
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=1787384760]
+[node name="LevelLabel" type="Label" parent="VBoxContainer" unique_id=1787384760]
 layout_mode = 2
 text = "LEVEL 99"
 label_settings = ExtResource("1_by0qf")
@@ -112,7 +113,7 @@ text = "You Scored"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Label2" type="Label" parent="VBoxContainer/ScorePanel/VBoxContainer" unique_id=77106810]
+[node name="ScoreLabel" type="Label" parent="VBoxContainer/ScorePanel/VBoxContainer" unique_id=77106810]
 layout_mode = 2
 text = "xxxxx"
 label_settings = SubResource("LabelSettings_mi1mi")
@@ -128,3 +129,6 @@ layout_mode = 2
 
 [node name="RestartButton2" parent="VBoxContainer/HBoxContainer" unique_id=623604594 instance=ExtResource("2_xcdys")]
 layout_mode = 2
+
+[node name="Jingle" type="AudioStreamPlayer2D" parent="." unique_id=1288108525]
+stream = ExtResource("6_xeqvr")
