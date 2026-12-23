@@ -79,6 +79,9 @@ scale = Vector2(0.7, 0.7)
 texture = ExtResource("8_0llrd")
 centered = false
 
+[node name="LevelCompletedUI" parent="CanvasLayer" parent_id_path=PackedInt32Array(767690251) index="1" unique_id=1616635403]
+navigate_path = "res://scenes/level_base/level_2.tscn"
+
 [node name="BlockerIce" parent="Blockers" parent_id_path=PackedInt32Array(942425261) index="0" unique_id=2099680471 instance=ExtResource("9_vnih0")]
 position = Vector2(544, 551)
 

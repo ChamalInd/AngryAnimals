@@ -76,6 +76,9 @@ scale = Vector2(0.7, 0.7)
 texture = ExtResource("8_7n6t6")
 centered = false
 
+[node name="LevelCompletedUI" parent="CanvasLayer" parent_id_path=PackedInt32Array(767690251) index="1" unique_id=1616635403]
+navigate_path = "res://scenes/main/main.tscn"
+
 [node name="BreakableWood7" parent="Structure" parent_id_path=PackedInt32Array(1854732772) index="0" unique_id=2032956198 instance=ExtResource("9_1er4v")]
 position = Vector2(885, 523)
 rotation = 1.5707964

@@ -4,10 +4,15 @@ extends PanelContainer
 @onready var score_label: Label = $VBoxContainer/ScorePanel/VBoxContainer/ScoreLabel
 @onready var jingle: AudioStreamPlayer2D = $Jingle
 @onready var h_box_container: HBoxContainer = $HBoxContainer
+@onready var next_level_button: UIButton = $VBoxContainer/HBoxContainer/NextLevelButton
+
+@export_file_path("*.tscn") var navigate_path: String
+
 const STAR = preload("uid://dfb2pba3mlubo")
 
 
 func _ready() -> void:
+	next_level_button.navigate_path = navigate_path
 	hide()
 	SignalHub.level_completed.connect(on_level_completed)
 

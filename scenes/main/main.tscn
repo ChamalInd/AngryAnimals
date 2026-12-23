@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://c4ri8okmigpum" path="res://assets/images/angry_birds_bg.png" id="1_iuonh"]
 [ext_resource type="FontFile" uid="uid://cgp5adxkg5ey6" path="res://assets/font/Coiny-Regular.ttf" id="2_k2fmo"]
 [ext_resource type="PackedScene" uid="uid://dfm8etms4c1la" path="res://scenes/level_select/level_select_button.tscn" id="3_k2fmo"]
-[ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/reload_button/restart_button.tscn" id="4_l3cfh"]
+[ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/ui_button/ui_button.tscn" id="4_l3cfh"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vom5j"]
 font = ExtResource("2_k2fmo")
