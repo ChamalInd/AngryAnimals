@@ -14,10 +14,11 @@
 [ext_resource type="PackedScene" uid="uid://dnqydbm32hdkw" path="res://scenes/breakable/breakable_poly_rock.tscn" id="12_0oed1"]
 [ext_resource type="PackedScene" uid="uid://bwx1k0ljpvh4l" path="res://scenes/cow/cow.tscn" id="13_od1d2"]
 [ext_resource type="AudioStream" uid="uid://b6tnnp1e338o7" path="res://assets/audio/ambience/birdsong.wav" id="14_76fv4"]
+[ext_resource type="PackedScene" uid="uid://cmyqjk2ircsot" path="res://scenes/camera/birde_cam.tscn" id="15_hltye"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_25oof"]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_48c0a"]
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_hltye"]
 normal = Vector2(-1, 0)
 
 [node name="LevelBase" type="Node" unique_id=53255109]
@@ -69,12 +70,13 @@ position = Vector2(811, 573)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=670183258]
 shape = SubResource("WorldBoundaryShape2D_25oof")
 
-[node name="TempWall" type="StaticBody2D" parent="." unique_id=1294256653]
-position = Vector2(21, 581)
+[node name="TempWall" type="Area2D" parent="." unique_id=426319189]
+position = Vector2(2007, 476)
+collision_layer = 0
+collision_mask = 2
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="TempWall" unique_id=298177539]
-position = Vector2(1080, -298.5)
-shape = SubResource("WorldBoundaryShape2D_48c0a")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TempWall" unique_id=1244450154]
+shape = SubResource("WorldBoundaryShape2D_hltye")
 
 [node name="SettleTimer" type="Timer" parent="." unique_id=1453347933]
 wait_time = 2.0
@@ -173,4 +175,12 @@ position = Vector2(993, 421)
 stream = ExtResource("14_76fv4")
 autoplay = true
 
+[node name="BirdeCam" parent="." unique_id=222429181 instance=ExtResource("15_hltye")]
+position = Vector2(1005, 324)
+limit_left = 0
+limit_top = 0
+limit_right = 2000
+limit_bottom = 648
+
+[connection signal="body_entered" from="TempWall" to="." method="_on_temp_wall_body_entered"]
 [connection signal="timeout" from="SettleTimer" to="." method="_on_settle_timer_timeout"]

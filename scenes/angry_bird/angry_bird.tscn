@@ -36,6 +36,7 @@ stream_4/stream = ExtResource("11_ul4kc")
 stream_5/stream = ExtResource("12_ux1jp")
 
 [node name="AngryBird" type="RigidBody2D" unique_id=1148405762]
+collision_layer = 3
 input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_25oof")
 gravity_scale = 0.3

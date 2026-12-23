@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cmyqjk2ircsot"]
+
+[ext_resource type="Script" uid="uid://cq78on4htx3h6" path="res://scenes/camera/birde_cam.gd" id="1_re8jp"]
+
+[node name="BirdeCam" type="Camera2D" unique_id=222429181]
+script = ExtResource("1_re8jp")
