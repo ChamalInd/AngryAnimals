@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://dfm8etms4c1la"]
+
+[ext_resource type="Texture2D" uid="uid://b6hbihrtpfpsf" path="res://assets/images/kenney_ui/Blue/Default/button_square_flat.png" id="1_8efk5"]
+[ext_resource type="Texture2D" uid="uid://bm3egx2loi8yp" path="res://assets/images/kenney_ui/Grey/Default/star_outline.png" id="2_5y0s4"]
+[ext_resource type="Script" uid="uid://bt7k5xb0mqlxw" path="res://scenes/level_select/level_select_button.gd" id="2_wdept"]
+[ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="3_wdept"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dhebs"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("1_8efk5")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_syfyl"]
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[node name="LevelSelectButton" type="PanelContainer" unique_id=65938086]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_dhebs")
+script = ExtResource("2_wdept")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=201791061]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LevelLabel" type="Label" parent="VBoxContainer" unique_id=2114748841]
+layout_mode = 2
+text = "99"
+label_settings = SubResource("LabelSettings_syfyl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=349700397]
+layout_mode = 2
+
+[node name="Star" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=2092575829]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("2_5y0s4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Star2" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=289337887]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("2_5y0s4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Star3" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=1008611760]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("2_5y0s4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="ScoreLabel" type="Label" parent="VBoxContainer" unique_id=523180965]
+layout_mode = 2
+text = "00000"
+label_settings = ExtResource("3_wdept")
+horizontal_alignment = 1
+vertical_alignment = 1

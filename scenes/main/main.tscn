@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://cs25yy3dbkrts"]
+
+[ext_resource type="Texture2D" uid="uid://c4ri8okmigpum" path="res://assets/images/angry_birds_bg.png" id="1_iuonh"]
+[ext_resource type="FontFile" uid="uid://cgp5adxkg5ey6" path="res://assets/font/Coiny-Regular.ttf" id="2_k2fmo"]
+[ext_resource type="PackedScene" uid="uid://dfm8etms4c1la" path="res://scenes/level_select/level_select_button.tscn" id="3_k2fmo"]
+[ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/reload_button/restart_button.tscn" id="4_l3cfh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vom5j"]
+font = ExtResource("2_k2fmo")
+font_size = 84
+font_color = Color(0.12156863, 0.83137256, 0.11764706, 1)
+outline_size = 20
+outline_color = Color(0.03137255, 0.2901961, 0.02745098, 1)
+
+[node name="Main" type="Control" unique_id=1431645032]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=927290783]
+self_modulate = Color(1, 0.7607843, 0.39607844, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_iuonh")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=34520639]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -96.5
+offset_right = 365.0
+offset_bottom = 96.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 96
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1816997161]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "ANGRY ANIMALS"
+label_settings = SubResource("LabelSettings_vom5j")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1461098522]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 24
+
+[node name="LevelSelectButton" parent="VBoxContainer/HBoxContainer" unique_id=65938086 instance=ExtResource("3_k2fmo")]
+layout_mode = 2
+level_number = 1
+
+[node name="LevelSelectButton2" parent="VBoxContainer/HBoxContainer" unique_id=727118229 instance=ExtResource("3_k2fmo")]
+layout_mode = 2
+level_number = 2
+
+[node name="LevelSelectButton3" parent="VBoxContainer/HBoxContainer" unique_id=1599368647 instance=ExtResource("3_k2fmo")]
+layout_mode = 2
+level_number = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1531858640]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=413233979]
+layout_mode = 2
+
+[node name="RestartButton" parent="MarginContainer/HBoxContainer" unique_id=297630215 instance=ExtResource("4_l3cfh")]
+layout_mode = 2
+
+[node name="RestartButton2" parent="MarginContainer/HBoxContainer" unique_id=1301087532 instance=ExtResource("4_l3cfh")]
+layout_mode = 2

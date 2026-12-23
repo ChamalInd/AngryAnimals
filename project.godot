@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="AngryAnimals"
-run/main_scene="uid://c3034gd5fh188"
+run/main_scene="uid://cs25yy3dbkrts"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
