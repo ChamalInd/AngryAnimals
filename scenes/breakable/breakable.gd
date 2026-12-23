@@ -38,6 +38,7 @@ func destroy() -> void:
 	collision_mask = 0
 	set_freeze_enabled.call_deferred(true)
 	break_sound.play()
+	SignalHub.emit_point_scored(points)
 	
 	create_score_label()
 	

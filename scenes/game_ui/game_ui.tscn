@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://3s87rbbuvip3"]
+
+[ext_resource type="Script" uid="uid://bydv2m5i5h7qk" path="res://scenes/game_ui/game_ui.gd" id="1_1i64n"]
+[ext_resource type="LabelSettings" uid="uid://bcmoxwildhbpo" path="res://references/score_label.tres" id="1_sq0em"]
+
+[node name="GameUI" type="Control" unique_id=1772007705]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_1i64n")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=124252698]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+
+[node name="ScoreLabel" type="Label" parent="MarginContainer" unique_id=1037976997]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "Score:
+00000"
+label_settings = ExtResource("1_sq0em")
+horizontal_alignment = 2
+vertical_alignment = 1

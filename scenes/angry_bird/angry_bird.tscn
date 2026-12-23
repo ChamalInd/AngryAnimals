@@ -40,6 +40,7 @@ texture = ExtResource("1_25oof")
 shape = SubResource("CircleShape2D_aarg2")
 
 [node name="Label" type="Label" parent="." unique_id=218429832]
+visible = false
 top_level = true
 offset_left = 4.0
 offset_top = 4.0

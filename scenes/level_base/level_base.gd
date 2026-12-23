@@ -13,9 +13,12 @@ extends Node
 @onready var birde_cam: BirdieCam = $BirdeCam
 @onready var queued_birds: Node2D = $QueuedBirds
 
+var _score: int = 0
+
 
 func _ready() -> void:
 	SignalHub.bird_removed.connect(on_bird_die)
+	SignalHub.point_scored.connect(on_point_earned)
 	create_queue()
 	
 
@@ -52,3 +55,8 @@ func _on_settle_timer_timeout() -> void:
 func _on_temp_wall_body_entered(body: Node2D) -> void:
 	if (body is AngryBird):
 		body.die()
+	
+
+func on_point_earned(point: int) -> void:
+	_score += point
+	SignalHub.emit_points_changed(_score)

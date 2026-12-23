@@ -16,6 +16,7 @@
 [ext_resource type="AudioStream" uid="uid://b6tnnp1e338o7" path="res://assets/audio/ambience/birdsong.wav" id="14_76fv4"]
 [ext_resource type="PackedScene" uid="uid://cmyqjk2ircsot" path="res://scenes/camera/birde_cam.tscn" id="15_hltye"]
 [ext_resource type="PackedScene" uid="uid://bp7nhhhxabbl1" path="res://scenes/bird_queue/bird_queue.tscn" id="16_gnfto"]
+[ext_resource type="PackedScene" uid="uid://3s87rbbuvip3" path="res://scenes/game_ui/game_ui.tscn" id="17_qgxpy"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_25oof"]
 
@@ -88,6 +89,10 @@ position = Vector2(0, -48.999996)
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("7_od1d2")
 centered = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=767690251]
+
+[node name="GameUI" parent="CanvasLayer" unique_id=1772007705 instance=ExtResource("17_qgxpy")]
 
 [node name="Floor" type="StaticBody2D" parent="." unique_id=1667995113]
 z_index = 100
