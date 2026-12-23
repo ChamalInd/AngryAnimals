@@ -8,12 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://73rq0ax1tyfd" path="res://assets/audio/voices/720754__peter_scream__joy-6.mp3" id="4_a4j3w"]
 [ext_resource type="AudioStream" uid="uid://cxsn2pbudpw1i" path="res://assets/audio/voices/720756__peter_scream__joy-8.mp3" id="5_4273k"]
 [ext_resource type="AudioStream" uid="uid://cpxwm382fix4e" path="res://assets/audio/effects/catapult.ogg" id="6_che4x"]
-[ext_resource type="AudioStream" uid="uid://qw7wop732avb" path="res://assets/audio/voices/birds/bird1.wav" id="7_c2tu1"]
-[ext_resource type="AudioStream" uid="uid://mmye2pwrhyv1" path="res://assets/audio/voices/birds/bird2.wav" id="8_p6j2p"]
-[ext_resource type="AudioStream" uid="uid://oivhtn4sffhf" path="res://assets/audio/voices/birds/bird3.wav" id="9_s6ft2"]
-[ext_resource type="AudioStream" uid="uid://bhrpd1j3r2kg7" path="res://assets/audio/voices/birds/bird4.wav" id="10_bcblp"]
-[ext_resource type="AudioStream" uid="uid://dbt7i6eftkna0" path="res://assets/audio/voices/birds/bird5.wav" id="11_ul4kc"]
-[ext_resource type="AudioStream" uid="uid://cghb213dae20w" path="res://assets/audio/voices/birds/bird6.wav" id="12_ux1jp"]
+[ext_resource type="AudioStream" uid="uid://ds4dh6auh7vbx" path="res://references/random_bird_sounds.tres" id="9_66kut"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_25oof"]
 bounce = 0.15
@@ -25,15 +20,6 @@ radius = 19.0
 streams_count = 2
 stream_0/stream = ExtResource("4_a4j3w")
 stream_1/stream = ExtResource("5_4273k")
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_66kut"]
-streams_count = 6
-stream_0/stream = ExtResource("7_c2tu1")
-stream_1/stream = ExtResource("8_p6j2p")
-stream_2/stream = ExtResource("9_s6ft2")
-stream_3/stream = ExtResource("10_bcblp")
-stream_4/stream = ExtResource("11_ul4kc")
-stream_5/stream = ExtResource("12_ux1jp")
 
 [node name="AngryBird" type="RigidBody2D" unique_id=1148405762]
 collision_layer = 3
@@ -72,7 +58,7 @@ stream = SubResource("AudioStreamRandomizer_lpb8u")
 stream = ExtResource("6_che4x")
 
 [node name="Speech" type="AudioStreamPlayer2D" parent="." unique_id=460527889]
-stream = SubResource("AudioStreamRandomizer_66kut")
+stream = ExtResource("9_66kut")
 
 [node name="RestTimer" type="Timer" parent="." unique_id=1138006056]
 wait_time = 1.5

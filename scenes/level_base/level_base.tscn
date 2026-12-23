@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://bwx1k0ljpvh4l" path="res://scenes/cow/cow.tscn" id="13_od1d2"]
 [ext_resource type="AudioStream" uid="uid://b6tnnp1e338o7" path="res://assets/audio/ambience/birdsong.wav" id="14_76fv4"]
 [ext_resource type="PackedScene" uid="uid://cmyqjk2ircsot" path="res://scenes/camera/birde_cam.tscn" id="15_hltye"]
+[ext_resource type="PackedScene" uid="uid://bp7nhhhxabbl1" path="res://scenes/bird_queue/bird_queue.tscn" id="16_gnfto"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_25oof"]
 
@@ -24,6 +25,7 @@ normal = Vector2(-1, 0)
 [node name="LevelBase" type="Node" unique_id=53255109]
 script = ExtResource("1_cr6la")
 bird_scene = ExtResource("8_48c0a")
+queued_bird_scene = ExtResource("16_gnfto")
 
 [node name="BgImages" type="Node2D" parent="." unique_id=1904866844]
 
@@ -205,6 +207,9 @@ limit_left = 0
 limit_top = 0
 limit_right = 2000
 limit_bottom = 648
+
+[node name="QueuedBirds" type="Node2D" parent="." unique_id=745030565]
+position = Vector2(136, 549)
 
 [connection signal="body_entered" from="TempWall" to="." method="_on_temp_wall_body_entered"]
 [connection signal="timeout" from="SettleTimer" to="." method="_on_settle_timer_timeout"]
