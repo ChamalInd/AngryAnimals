@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://b12qmf611xg14"]
+
+[ext_resource type="Script" uid="uid://clrrkygsdgrkl" path="res://scenes/level_completed/level_completed_ui.gd" id="1_66e2c"]
+[ext_resource type="LabelSettings" uid="uid://pf5guftvuufr" path="res://references/testing_labels.tres" id="1_by0qf"]
+[ext_resource type="Texture2D" uid="uid://qs881ehu2lqs" path="res://assets/images/kenney_ui/Green/Default/star_outline.png" id="1_xcdys"]
+[ext_resource type="PackedScene" uid="uid://ck6aqemlenvyl" path="res://scenes/reload_button/restart_button.tscn" id="2_xcdys"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sbyiq"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.078431375, 0.70980394, 0.88235295, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.011764706, 0.3254902, 0.40784314, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rj6kc"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.74509805, 0.74509805, 0.74509805, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.91764706, 0.8, 0.2, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_mi1mi"]
+font_size = 24
+font_color = Color(0, 0, 0, 1)
+outline_color = Color(0, 0, 0, 1)
+
+[node name="LevelCompletedUI" type="PanelContainer" unique_id=1616635403]
+custom_minimum_size = Vector2(264, 250)
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_sbyiq")
+script = ExtResource("1_66e2c")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=809861855]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -46)
+theme_override_constants/separation = -8
+
+[node name="Star" type="TextureRect" parent="HBoxContainer" unique_id=1951653983]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 32)
+offset_transform_rotation = -0.2617994
+texture = ExtResource("1_xcdys")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Star2" type="TextureRect" parent="HBoxContainer" unique_id=685095699]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+texture = ExtResource("1_xcdys")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Star3" type="TextureRect" parent="HBoxContainer" unique_id=1705809684]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 32)
+offset_transform_rotation = 0.2617994
+texture = ExtResource("1_xcdys")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=807403427]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1787384760]
+layout_mode = 2
+text = "LEVEL 99"
+label_settings = ExtResource("1_by0qf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScorePanel" type="PanelContainer" parent="VBoxContainer" unique_id=1519097503]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rj6kc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ScorePanel" unique_id=1089237164]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/ScorePanel/VBoxContainer" unique_id=683593726]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "You Scored"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/ScorePanel/VBoxContainer" unique_id=77106810]
+layout_mode = 2
+text = "xxxxx"
+label_settings = SubResource("LabelSettings_mi1mi")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=566319428]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="RestartButton" parent="VBoxContainer/HBoxContainer" unique_id=297630215 instance=ExtResource("2_xcdys")]
+layout_mode = 2
+
+[node name="RestartButton2" parent="VBoxContainer/HBoxContainer" unique_id=623604594 instance=ExtResource("2_xcdys")]
+layout_mode = 2

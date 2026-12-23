@@ -8,6 +8,8 @@ extends Node
 @export_range(2, 6, 1) var queue_size: int = 4
 @export var queue_space: float = 50.0
 
+@export_group("Scoring")
+
 @onready var bird_spawn: Marker2D = $BirdSpawn
 @onready var settle_timer: Timer = $SettleTimer
 @onready var birde_cam: BirdieCam = $BirdeCam
@@ -32,12 +34,15 @@ func create_queue() -> void:
 
 func level_completed() -> void:
 	SignalHub.emit_level_completed(_score, 0, 0)
+	print("ok")
 	_level_completed = true
 
 
 func spawn_bird() -> void:
 	if (_level_completed):
 		return
+		
+	print(get_tree().get_node_count_in_group("cows"))
 		
 	if (get_tree().get_node_count_in_group("cows") == 0):
 		level_completed()

@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://ba1gvh10wre2i" path="res://scenes/breakable/breakable_wood.tscn" id="10_uakon"]
 [ext_resource type="PackedScene" uid="uid://d6vfmup073vp" path="res://scenes/breakable/breakable_ice.tscn" id="11_0oed1"]
 [ext_resource type="PackedScene" uid="uid://dnqydbm32hdkw" path="res://scenes/breakable/breakable_poly_rock.tscn" id="12_0oed1"]
+[ext_resource type="PackedScene" uid="uid://b12qmf611xg14" path="res://scenes/level_completed/level_completed_ui.tscn" id="12_bkv5l"]
 [ext_resource type="PackedScene" uid="uid://bwx1k0ljpvh4l" path="res://scenes/cow/cow.tscn" id="13_od1d2"]
 [ext_resource type="AudioStream" uid="uid://b6tnnp1e338o7" path="res://assets/audio/ambience/birdsong.wav" id="14_76fv4"]
 [ext_resource type="PackedScene" uid="uid://cmyqjk2ircsot" path="res://scenes/camera/birde_cam.tscn" id="15_hltye"]
@@ -93,6 +94,19 @@ centered = false
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=767690251]
 
 [node name="GameUI" parent="CanvasLayer" unique_id=1772007705 instance=ExtResource("17_qgxpy")]
+
+[node name="LevelCompletedUI" parent="CanvasLayer" unique_id=1616635403 instance=ExtResource("12_bkv5l")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -132.0
+offset_top = -125.0
+offset_right = 132.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="Floor" type="StaticBody2D" parent="." unique_id=1667995113]
 z_index = 100
